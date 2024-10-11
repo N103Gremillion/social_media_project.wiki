@@ -1,5 +1,9 @@
 # Available Calls
 
+## API Endpoints
+
+
+
 ## Dependencies
 
 - express
@@ -8,6 +12,29 @@
 - cors
 
 ## API Endpoints
+
+### addUser
+
+### getUserGoals
+
+### checkForUser
+
+### changeUserName
+
+### changeUserPassword
+
+### addGoal
+
+### deleteGoal
+
+### incrementLikes
+
+### decrementLikes
+
+### addCheckpoint
+
+### getProfilePicture
+
 
 # Database
 
