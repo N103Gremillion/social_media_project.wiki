@@ -1,6 +1,4 @@
-# Available Calls
-
-## API Endpoints
+# API Endpoints
 
 ### addUser
 
