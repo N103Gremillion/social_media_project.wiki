@@ -2,7 +2,16 @@
 
 ### addUser
 
+|Type|Parameters|
+|POST|name, email, password|
+
+### addGoal
+
+### addCheckpoint
+
 ### getUserGoals
+
+### getProfilePicture
 
 ### checkForUser
 
@@ -10,17 +19,13 @@
 
 ### changeUserPassword
 
-### addGoal
-
 ### deleteGoal
 
 ### incrementLikes
 
 ### decrementLikes
 
-### addCheckpoint
 
-### getProfilePicture
 
 
 # Database
