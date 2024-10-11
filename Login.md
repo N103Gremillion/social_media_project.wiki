@@ -1,0 +1,24 @@
+# Login Page Documentation
+## Overview
+The `Login` page is the starting page for our social media platform that allows users with a valid username and password to access their account and traverse the other pages on our site. If the user does not have an account, they can click the `SignUp` button that will link them to the sign up page and create an account.
+## Features
+* Form fields for entering the users username and password
+* Submit button that changes to the main pages
+* Link button to change to sign up page
+## Usage
+To use the `Login` page, import it into your main application file or any other files being used to display the Login Page. Here is an example:
+```jsx
+import React from 'react'
+import Login from './path/to/Login' //Adjust the path as necessary
+
+function App () {
+ return (
+  <div>
+   <Login />
+  </div>
+ )
+}
+
+export default App
+```
+
