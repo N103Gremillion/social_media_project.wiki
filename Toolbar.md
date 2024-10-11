@@ -24,7 +24,7 @@ import { Link } from "react-router-dom"
     to="page2"
     >
     Page2
-</Link>
+</Link>```
 
 ### the router component that the Links interact with
 ```jsx
@@ -35,7 +35,7 @@ import Page2 from "./Page2";
 const router = createBrowserRouter([
   { path: "page1", element: <Page1 /> },
   { path: "page2", element: <Page2 /> }
-]);
+]);```
 
 
 ## Usage
@@ -55,4 +55,4 @@ const App = () => {
   );
 };
 
-export default App;
+export default App;```
