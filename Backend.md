@@ -2,17 +2,6 @@
 
 ## API Endpoints
 
-
-
-## Dependencies
-
-- express
-- mysql2
-- multer
-- cors
-
-## API Endpoints
-
 ### addUser
 
 ### getUserGoals
