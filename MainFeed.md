@@ -13,7 +13,6 @@ The `MainFeedPage` component provides the main functionality for displaying, add
 - [Styles](#styles)
 - [How to Use](#how-to-use)
 
----
 
 ## Component Structure
 
@@ -21,6 +20,7 @@ The `MainFeedPage` component is a React Functional Component (`React.FC`) that u
 
 ```typescript
 const MainFeedPage : React.FC = () => { ... }
+```
 
 Dependencies
 
@@ -29,7 +29,7 @@ Dependencies
     FormData: To handle form submissions with files (for image upload).
     Post: A child component that represents an individual post (imported from ./Post).
 
-Types
+## Types
 PostType
 
 Defines the structure of a post, with properties such as title, content, author, date, image path, and likes.
@@ -45,7 +45,7 @@ type PostType = {
   likes: number;
 };
 
-State Variables
+## State Variables
 State Hooks
 
     isPostPromptOpen: Controls the visibility of the "Add Post" prompt.
@@ -59,7 +59,7 @@ API URL
 
     BASE_URL: Base URL for the backend API (default: http://localhost:4000/).
 
-Functions
+## Functions
 fetchPosts
 
 Fetches existing posts from the backend and updates the posts state.
@@ -82,7 +82,7 @@ Input Handlers
 submitPost
 
 Sends the new post data to the backend. If successful, the new post is added to posts.
-Styles
+## Styles
 Component Styles
 
 Inline styles used in the component:
@@ -91,7 +91,7 @@ Inline styles used in the component:
     addPostButtonStyle: Styles for the "+ Post" button.
     postPromptOverlayStyle: Styles the "Add Post" overlay.
 
-How to Use
+## How to Use
 Prerequisites
 
     Make sure the backend API is running and accessible at BASE_URL.
