@@ -2,14 +2,15 @@ MainFeedPage Component Documentation
 Overview
 
 The MainFeedPage component provides the main functionality for displaying, adding, and managing posts in the feed. It features asynchronous data fetching, controlled input fields, and form handling, with integrated image upload support.
-Table of Contents
+# Table of Contents
 
-    [Component Structure](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed/_edit#component-structure)
-    [Types](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed/_edit#types)
-    [State Variables](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed/_edit#state-variables)
-    [Functions](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed/_edit#functions)
-    [Styles](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed/_edit#styles)
-    [How to Use](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed/_edit#how-to-use)
+- [Component Structure](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#component-structure)
+- [Types](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#types)
+- [State Variables](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#state-variables)
+- [Functions](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#functions)
+- [Styles](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#styles)
+- [How to Use](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#how-to-use)
+
 
 Component Structure
 
