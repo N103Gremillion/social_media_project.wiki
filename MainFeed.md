@@ -1,23 +1,25 @@
-MainFeedPage Component Documentation
-Overview
+# MainFeedPage Component Documentation
 
-The MainFeedPage component provides the main functionality for displaying, adding, and managing posts in the feed. It features asynchronous data fetching, controlled input fields, and form handling, with integrated image upload support.
-# Table of Contents
+## Overview
 
-- [Component Structure](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#component-structure)
-- [Types](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#types)
-- [State Variables](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#state-variables)
-- [Functions](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#functions)
-- [Styles](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#styles)
-- [How to Use](https://github.com/N103Gremillion/Social_Media_Project/wiki/MainFeed#how-to-use)
+The `MainFeedPage` component provides the main functionality for displaying, adding, and managing posts in the feed. It features asynchronous data fetching, controlled input fields, and form handling, with integrated image upload support.
 
+## Table of Contents
 
-Component Structure
+- [Component Structure](#component-structure)
+- [Types](#types)
+- [State Variables](#state-variables)
+- [Functions](#functions)
+- [Styles](#styles)
+- [How to Use](#how-to-use)
 
-The MainFeedPage component is a React Functional Component (React.FC) that utilizes TypeScript for type checking and React hooks like useState and useEffect to manage its internal state. It interacts with a backend API to fetch and submit post data.
+---
 
-typescript
+## Component Structure
 
+The `MainFeedPage` component is a React Functional Component (`React.FC`) that utilizes TypeScript for type checking and React hooks like `useState` and `useEffect` to manage its internal state. It interacts with a backend API to fetch and submit post data.
+
+```typescript
 const MainFeedPage : React.FC = () => { ... }
 
 Dependencies
