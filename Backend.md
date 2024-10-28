@@ -18,6 +18,18 @@ Adds checkpoint information. Each goal may have multiple checkpoints, and a chec
 | ------------- | ------------- | ------------- |
 | POST  | goalId, name, date  | checkpoint_id |
 
+### deleteCheckpoints
+Deletes all checkpoints associated with a goal.
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | goalId  | - |
+
+### getCheckpoints
+Deletes all checkpoints associated with a goal.
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | userId, goalId  | { id, name, description, date, completed }[] |
+
 ### getUserGoals
 Retrieves all the goals of a single user.
 | Type  | Parameters  | Returns |
