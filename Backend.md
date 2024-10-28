@@ -6,35 +6,11 @@ Adds essential user information.
 | ------------- | ------------- | ------------- |
 | POST  | name, email, password  | user_id |
 
-### addGoal
-Adds goal information. Each goal is associated with exactly one user.
+### checkForUser
+Checks to see if the user with the given name and password exists and will return their id if so.
 | Type  | Parameters  | Returns |
 | ------------- | ------------- | ------------- |
-| POST  | userId, goalName, goalDescription, goalStartDate, goalEndDate  | goal_id |
-
-### addCheckpoint
-Adds checkpoint information. Each goal may have multiple checkpoints, and a checkpoint will be associated with exactly one goal.
-| Type  | Parameters  | Returns |
-| ------------- | ------------- | ------------- |
-| POST  | goalId, name, date  | checkpoint_id |
-
-### deleteCheckpoints
-Deletes all checkpoints associated with a goal.
-| Type  | Parameters  | Returns |
-| ------------- | ------------- | ------------- |
-| POST  | goalId  | - |
-
-### getCheckpoints
-Deletes all checkpoints associated with a goal.
-| Type  | Parameters  | Returns |
-| ------------- | ------------- | ------------- |
-| POST  | userId, goalId  | { id, name, description, date, completed }[] |
-
-### getUserGoals
-Retrieves all the goals of a single user.
-| Type  | Parameters  | Returns |
-| ------------- | ------------- | ------------- |
-| Get | userId  | name, description, start_date, end_date, current_progress |
+| Get | userName, userPassword  | user_id |
 
 ### getProfilePicture
 Retrieves the profile picture of a user.
@@ -54,11 +30,41 @@ Changes the password of a user.
 | ------------- | ------------- | ------------- |
 | POST  | userId, newPassword  | success |
 
+### addGoal
+Adds goal information. Each goal is associated with exactly one user.
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | userId, goalName, goalDescription, goalStartDate, goalEndDate  | goal_id |
+
+### getUserGoals
+Retrieves all the goals of a single user.
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| Get | userId  | name, description, start_date, end_date, current_progress |
+
 ### deleteGoal
 Deletes a goal and its attached checkpoints.
 | Type  | Parameters  | Returns |
 | ------------- | ------------- | ------------- |
 | POST  | userId, goalId | deleted |
+
+### addCheckpoint
+Adds checkpoint information. Each goal may have multiple checkpoints, and a checkpoint will be associated with exactly one goal.
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | goalId, name, date  | checkpoint_id |
+
+### deleteCheckpoints
+Deletes all checkpoints associated with a goal.
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | goalId  | - |
+
+### getCheckpoints
+Deletes all checkpoints associated with a goal.
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | userId, goalId  | { id, name, description, date, completed }[] |
 
 ### incrementLikes
 Increases the likes value of a goal by one.
@@ -71,12 +77,6 @@ Decreases the likes value of a goal by one.
 | Type  | Parameters  | Returns |
 | ------------- | ------------- | ------------- |
 | POST  | goalId  | message |
-
-### checkForUser
-Checks to see if the user with the given name and password exists and will return their id if so.
-| Type  | Parameters  | Returns |
-| ------------- | ------------- | ------------- |
-| Get | userName, userPassword  | user_id |
 
 
 # Table Attributes
