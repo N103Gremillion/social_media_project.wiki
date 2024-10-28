@@ -106,6 +106,7 @@ Decreases the likes value of a goal by one.
 | name     | varchar(100) | 
 | description | text |
 | date | date |
+| completed | int |
 
 ### user_goals
 | Field | Type |
