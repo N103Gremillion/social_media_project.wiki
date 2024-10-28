@@ -34,8 +34,7 @@ PostType
 
 Defines the structure of a post, with properties such as title, content, author, date, image path, and likes.
 
-typescript
-```
+```typescript
 type PostType = {
   title: string;
   content: string;
@@ -65,8 +64,8 @@ fetchPosts
 
 Fetches existing posts from the backend and updates the posts state.
 
-typescript
-```
+
+```typescript
 const fetchPosts = async () => { ... }
 ```
 openPromptForPost and closePromptForPost
