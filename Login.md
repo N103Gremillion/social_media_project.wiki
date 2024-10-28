@@ -22,5 +22,5 @@ function App () {
 export default App
 ```
 ## Functions
-The `handleLogin` function is used to check if the text fields are filled in and if the email is in a correct email format. If these fields are not filled in correctly, then an error will show and let the user know. Then if all the information is there, it will check the database to see if there is an account that uses the same email and password. If an account is found then the user will be sent to the main dashboard page, if no account exists then an error will be shown to the user.
+The `handleLogin` function is used to check if the text fields are filled in and if the email is in a correct email format. If these fields are not filled in correctly, then an error will show and let the user know. Then if all the information is there, it will check the database to see if there is an account that uses the same email and password. If an account is found then the user's ID will be stored for the other pages to access and the user will be sent to the main dashboard page, if no account exists then an error will be shown to the user.
 
