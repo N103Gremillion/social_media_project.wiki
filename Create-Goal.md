@@ -9,7 +9,6 @@ The twist of our social media platform is to revolve the functionality around th
 - ability to insert start/end date
 - ability to add goal to database
 
-Currently the start and end dates must be in the syntax specified in the default value of the text fields (YYYY-MM-DD).
 
 # Checkpoints
 
@@ -22,5 +21,6 @@ While in the process of finishing your goals, you should be keeping track of wha
 - ability to add checkpoint name
 - ability to add checkpoint date
 - ability to add a checkpoint to your goal
-- visual representation of checkpoints as you add them
+- visual graphic displaying all your checkpoints
+- ability to edit checkpoints by clicking on them
 
