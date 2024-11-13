@@ -1,6 +1,6 @@
 # Sign Up Page Documentation
 ## Overview
-The `SignUp` page is allows the user to create an account using their username, email, and password. It also allows the user to go back to the Login page.
+The `SignUp` page allows the user to create an account using their username, email, and password. It also allows the user to go back to the Login page.
 ## Features
 * Form fields for entering a username, email, and password
 * Submit button that creates a user using the given username, email, and password
