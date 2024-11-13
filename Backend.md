@@ -146,3 +146,21 @@ Decreases the likes value of a goal by one.
 | Type  | Parameters  | Returns |
 | ------------- | ------------- | ------------- |
 | POST  | goalId  | message |
+
+### notifications
+Fetches notifications data for user accessing page
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| GET | userId | notifications[] |
+
+### notifications/:userId/accept
+Accepts a request to follow notification and adds follower
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | notificationId  | - |
+
+### notifications/:userId/reject
+Rejects a request to follow notification
+| Type  | Parameters  | Returns |
+| ------------- | ------------- | ------------- |
+| POST  | notifiactionId | - |
