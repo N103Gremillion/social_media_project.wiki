@@ -7,3 +7,5 @@ The explore page was designed to match that of the browser version of Instagram,
 - Ability to click on related posts via the checkpoints display
 - Ability to create comments for a post
 
+## Layout
+The initial layout is a simple display of posts, separated into three columns. Once a user clicks on one of these posts, they are able to view the entire post (the initial posts are cropped to fit the screen better), posts belonging to the same goal via the display, and the comment section.
