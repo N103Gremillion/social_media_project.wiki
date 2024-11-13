@@ -4,7 +4,8 @@ The `Login` page is the starting page for our social media platform that allows 
 ## Features
 * Form fields for entering the users email and password
 * Submit button that changes to the main pages
-* Link button to change to sign up page
+* Link button to change to the Forgot Password page
+* Link button to change to Sign up page
 ## Usage
 To use the `Login` page, import it into your main application file or any other files being used to display the Login Page. Here is an example:
 ```jsx
