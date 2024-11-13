@@ -1,14 +1,15 @@
-Home Component Documentation
-Overview
+# Home Component Documentation
+## Overview
 
 The Home component is a central part of a social media-themed application. It displays a feed of posts from users that the current user is following, along with follower information and user interactions, such as viewing a follower’s profile and liking posts.
 Table of Contents
 
-    [Component Structure](https://github.com/N103Gremillion/Social_Media_Project/wiki/_new#component-structure)
-    [Interfaces](https://github.com/N103Gremillion/Social_Media_Project/wiki/_new#interfaces)
-    [State Variables](https://github.com/N103Gremillion/Social_Media_Project/wiki/_new#state-variables)
-    [Functions](https://github.com/N103Gremillion/Social_Media_Project/wiki/_new#functions)
-    [Component Rendering](https://github.com/N103Gremillion/Social_Media_Project/wiki/_new#component-rendering)
+ ### Table of Contents
+1. [Component Structure](#component-structure)
+2. [Interfaces](#interfaces)
+3. [State Variables](#state-variables)
+4. [Functions](#functions)
+5. [Component Rendering](#component-rendering)
 
 Component Structure
 Import Statements
