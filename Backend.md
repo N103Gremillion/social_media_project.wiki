@@ -260,29 +260,6 @@ Description: Retrieves profile information for users that a specified user is fo
         Error (500): { error: string }
 
 ## Functions for the Signup system
-- POST /existingUsers
-    Description: Checks to see if an account already exists with this email.
-    Endpoint: /existingUsers
-    Method: POST
-    Route Parameters:
-        email (required): email to check if an account already exists
-    Response:
-        Success (200): results
-        Error (500): {error: error.message}
-        Error (500): {error: "User already exists"
-
-- POST /sendEmail
-    Description: Sends emails to the given email address
-    Endpoint: /sendEmail
-    Method: POST
-    Route Parameters:
-        email (required): Email address to send emails to.
-        subject (required): Text to put on the subject line of the email.
-        text (required): Text that explains why the email was sent to them.
-    Response:
-        Success (200): "Success"
-        Error (500): {error: error.message}
-
 -POST /addUser
     Description: Creates a new account in the database with the given username, email, and password
     Endpoint: /addUser
@@ -295,15 +272,62 @@ Description: Retrieves profile information for users that a specified user is fo
         Success (200): {id: results.insertId}
         Error (500): {error: error.message}
 
-## Functions for the Login system
+## Functions to check for existing users
 - POST /checkForUser
     Description: Checks to see if the account for the email and password exists
     Endpoint: /checkForUser
     Method: POST
     Route Parameters:
         email (required): email of the user
-        password (required): password of the user
+        password: password of the user
     Response:
         Success (200): results
         Error (500): {error: error.message}
         Error (500): {error: "User not found"}
+
+- POST /existingUsers
+    Description: Checks to see if an account already exists with this email.
+    Endpoint: /existingUsers
+    Method: POST
+    Route Parameters:
+        email (required): email to check if an account already exists
+    Response:
+        Success (200): results
+        Error (500): {error: error.message}
+        Error (500): {error: "User already exists"
+
+## Function to send emails
+- POST /sendEmail
+    Description: Sends emails to the given email address
+    Endpoint: /sendEmail
+    Method: POST
+    Route Parameters:
+        email (required): Email address to send emails to.
+        subject (required): Text to put on the subject line of the email.
+        text (required): Text that explains why the email was sent to them.
+    Response:
+        Success (200): "Success"
+        Error (500): {error: error.message}
+
+## Functions to change account information
+-POST /changeUserName
+    Description: Changes the accounts username in the database
+    Endpoint: /changeUserName
+    Method: POST
+    Route Parameters:
+        id (required): User's id to change a specific account
+        userValue (required): The new username for the account
+    Response:
+        Success (200): {success: true}
+        Error (500): {error: error.message}
+
+-POST /changeUserPassword
+    Description: Changes the accounts password in the database
+    Endpoint: /changeUserPassword
+    Method: POST
+    Route Parameters:
+        id (required): User's id to change a specific account
+        userValue (required): The new password for the account
+    Response:
+        Success (200): {success: true}
+        Error (500): {error: error.message}
