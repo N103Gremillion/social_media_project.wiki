@@ -11,16 +11,16 @@ Table of Contents
 4. [Functions](#functions)
 5. [Component Rendering](#component-rendering)
 
-Component Structure
-Import Statements
+# Component Structure
+## Import Statements
 
 The component imports React and various libraries for state management, data fetching, and UI components:
 
-    React: for core component functionality
-    Axios: for HTTP requests
-    React-Bootstrap: for styled image components
-    Material-UI (MUI): for icons
-    Custom Components: ImageModal for image display and AccountOverview for displaying follower information
+    - React: for core component functionality
+    - Axios: for HTTP requests
+    - React-Bootstrap: for styled image components
+    - Material-UI (MUI): for icons
+    - Custom Components: ImageModal for image display and AccountOverview for displaying follower information
 
 Interfaces
 users
