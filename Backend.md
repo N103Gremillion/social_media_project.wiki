@@ -260,7 +260,7 @@ Description: Retrieves profile information for users that a specified user is fo
         Error (500): { error: string }
 
 ## Functions for the Signup system
--POST /addUser
+- POST /addUser
     Description: Creates a new account in the database with the given username, email, and password
     Endpoint: /addUser
     Method: POST
@@ -310,7 +310,7 @@ Description: Retrieves profile information for users that a specified user is fo
         Error (500): {error: error.message}
 
 ## Functions to change account information
--POST /changeUserName
+- POST /changeUserName
     Description: Changes the accounts username in the database
     Endpoint: /changeUserName
     Method: POST
@@ -321,8 +321,8 @@ Description: Retrieves profile information for users that a specified user is fo
         Success (200): {success: true}
         Error (500): {error: error.message}
 
--POST /changeUserPassword
-    \t Description: Changes the accounts password in the database
+- POST /changeUserPassword
+    Description: Changes the accounts password in the database
     Endpoint: /changeUserPassword
     Method: POST
     Route Parameters:
