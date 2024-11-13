@@ -1,5 +1,3 @@
-# Goals
-
 ## Overview
 The goals page allows users to view and edit all their goals, checkpoints, and posts. 
 
