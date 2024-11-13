@@ -14,15 +14,16 @@ The component manages two pieces of state:
 # API Endpoints
 The component interacts with the following endpoints:
 
-GET /notifications?userId=<userId>: Retrieves notifications for the user.
-POST /notifications/<notificationId>/accept: Accepts a follow request notification.
-POST /notifications/<notificationId>/reject: Rejects a follow request notification.
-Props
+* **GET** /notifications?userId=<userId>: Retrieves notifications for the user.
+* **POST**/notifications/<notificationId>/accept: Accepts a follow request notification.
+* **POST**/notifications/<notificationId>/reject: Rejects a follow request notification.
+
+# Props
 The NotificationsPage component does not accept any props.
 
-
 # Notification Interface
-` interface Notification {
+``` typescript
+ interface Notification {
     id: number;
     reciever_id: number;
     sender_id: number;
@@ -31,15 +32,16 @@ The NotificationsPage component does not accept any props.
     created_at: string;
     senderName: string;
     senderProfilePicture: string | 'Person2Icon';
-} `
+} 
+```
 
 
 
 Usage
 To use NotificationsPage, import it into your application where you need to display user notifications:
 
-
-` import React from 'react';
+``` typescript
+import React from 'react';
 import NotificationsPage from './path/to/NotificationsPage';
 
 const App = () => {
@@ -49,8 +51,8 @@ const App = () => {
     </div>
   );
 };
-export default App; `
-
+export default App; 
+```
 # Function Descriptions
 * fetchNotifications: An async function that fetches notifications for the logged-in user. If successful, it updates the notifications state; if there’s an error, it sets an error message.
 * acceptFollowRequest(notificationId: number): Sends a POST request to accept a follow request and removes the accepted notification from the list.
