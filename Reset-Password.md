@@ -21,3 +21,4 @@ function App () {
 export default App
 ```
 ## Functions
+The `handleReset` function is used to change the user's password and to send them back to the login page once it is changed.
