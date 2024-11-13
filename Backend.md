@@ -164,3 +164,97 @@ Rejects a request to follow notification
 | Type  | Parameters  | Returns |
 | ------------- | ------------- | ------------- |
 | POST  | notifiactionId | - |
+
+## Functions for follow system 
+- GET /isFollowing
+
+    Description: Checks if the current user is following another user.
+    Endpoint: /isFollowing
+    Method: GET
+    Query Parameters:
+        currentUserId (required): ID of the user performing the check.
+        userIdToFollow (required): ID of the user to check if they are being followed.
+    Response:
+        Success (200): { isFollowing: boolean }
+        Error (500): { error: string }
+
+- POST /follow
+
+    Description: Allows a user to follow another user.
+    Endpoint: /follow
+    Method: POST
+    Body Parameters:
+        followerId (required): ID of the user who wants to follow.
+        userId (required): ID of the user to follow.
+    Response:
+        Success (201): { success: true }
+        Error (400): { error: "User cannot follow themselves." }
+        Error (409): { error: "Already following this user." }
+        Error (500): { error: string }
+
+- POST /unfollow
+
+    Description: Allows a user to unfollow another user.
+    Endpoint: /unfollow
+    Method: POST
+    Body Parameters:
+        followerId (required): ID of the user who wants to unfollow.
+        userId (required): ID of the user to be unfollowed.
+    Response:
+        Success (201): { success: true }
+        Error (404): { error: "Follow relationship not found." }
+        Error (500): { error: "Database error." }
+
+- GET /followers
+
+    Description: Retrieves the follower and following counts for a user.
+    Endpoint: /followers
+    Method: GET
+    Query Parameters:
+        userId (required): ID of the user for whom follower and following counts are retrieved.
+    Response:
+        Success (200): { followersCount: number, followingCount: number }
+        Error (500): { error: string }
+
+- GET /followerIds
+
+    Description: Retrieves a list of user IDs that the specified user is following.
+    Endpoint: /followerIds
+    Method: GET
+    Query Parameters:
+        userId (required): ID of the user whose followees are retrieved.
+    Response:
+        Success (200): [{ user_id: number }]
+        Error (500): { error: string }
+
+- GET /followingInfo
+Description: Retrieves profile information for users that a specified user is following.
+    Endpoint: /followingInfo
+    Method: GET
+    Query Parameters:
+        followingIds (required): List of IDs for users being followed.
+    Response:
+        Success (200): { followingInfo: [{ name: string, profilePicture: string }] }
+        Error (500): { error: string }
+
+- GET /api/postsOfFollowing
+
+    Description: Retrieves posts from users the current user is following.
+    Endpoint: /api/postsOfFollowing
+    Method: GET
+    Query Parameters:
+        ids (required): Comma-separated list of user IDs whose posts should be fetched.
+    Response:
+        Success (200): [{ id, ownerId, goalId, checkpointId, title, content, author, date, imagePath, likes }]
+        Error (500): { error: string }
+
+- GET /user/:userId/followers
+
+    Description: Retrieves a list of followers and following users for a specified user.
+    Endpoint: /user/:userId/followers
+    Method: GET
+    Route Parameters:
+        userId (required): ID of the user whose followers and following users are to be retrieved.
+    Response:
+        Success (200): { followers: [{ id, name, profilePicture }], following: [{ id, name, profilePicture }] }
+        Error (500): { error: string }
