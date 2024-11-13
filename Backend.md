@@ -322,7 +322,7 @@ Description: Retrieves profile information for users that a specified user is fo
         Error (500): {error: error.message}
 
 -POST /changeUserPassword
-    Description: Changes the accounts password in the database
+    \t Description: Changes the accounts password in the database
     Endpoint: /changeUserPassword
     Method: POST
     Route Parameters:
