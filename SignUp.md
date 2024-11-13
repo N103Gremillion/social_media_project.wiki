@@ -7,7 +7,7 @@ The `SignUp` page allows the user to create an account using their username, ema
 * Link button to change to the login page
 * Prompt to submit verification code
 ## Usage
-To use the `SignUp` page, import it into your main application file or any other files being used, to display the Sign up Page. Here is an example:
+To use the `SignUp` page, import it into your main application file or any other files being used to display the Sign up Page. Here is an example:
 ```jsx
 import React from 'react'
 import SignUp from './path/to/SignUp' //Adjust the path as necessary
