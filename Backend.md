@@ -153,13 +153,13 @@ Fetches notifications data for user accessing page
 | ------------- | ------------- | ------------- |
 | GET | userId | notifications[] |
 
-### notifications/:userId/accept
+### notifications/:notificationId/accept
 Accepts a request to follow notification and adds follower
 | Type  | Parameters  | Returns |
 | ------------- | ------------- | ------------- |
 | POST  | notificationId  | - |
 
-### notifications/:userId/reject
+### notifications/:notificationId/reject
 Rejects a request to follow notification
 | Type  | Parameters  | Returns |
 | ------------- | ------------- | ------------- |
