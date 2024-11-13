@@ -258,3 +258,52 @@ Description: Retrieves profile information for users that a specified user is fo
     Response:
         Success (200): { followers: [{ id, name, profilePicture }], following: [{ id, name, profilePicture }] }
         Error (500): { error: string }
+
+## Functions for the Signup system
+- POST /existingUsers
+    Description: Checks to see if an account already exists with this email.
+    Endpoint: /existingUsers
+    Method: POST
+    Route Parameters:
+        email (required): email to check if an account already exists
+    Response:
+        Success (200): results
+        Error (500): {error: error.message}
+        Error (500): {error: "User already exists"
+
+- POST /sendEmail
+    Description: Sends emails to the given email address
+    Endpoint: /sendEmail
+    Method: POST
+    Route Parameters:
+        email (required): Email address to send emails to.
+        subject (required): Text to put on the subject line of the email.
+        text (required): Text that explains why the email was sent to them.
+    Response:
+        Success (200): "Success"
+        Error (500): {error: error.message}
+
+-POST /addUser
+    Description: Creates a new account in the database with the given username, email, and password
+    Endpoint: /addUser
+    Method: POST
+    Route Parameters:
+        name (required): The username of the new account
+        email (required): The email of the new account
+        password (required): The password of the new account
+    Response:
+        Success (200): {id: results.insertId}
+        Error (500): {error: error.message}
+
+## Functions for the Login system
+- POST /checkForUser
+    Description: Checks to see if the account for the email and password exists
+    Endpoint: /checkForUser
+    Method: POST
+    Route Parameters:
+        email (required): email of the user
+        password (required): password of the user
+    Response:
+        Success (200): results
+        Error (500): {error: error.message}
+        Error (500): {error: "User not found"}
